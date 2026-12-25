@@ -22,26 +22,26 @@
 
 ## Key Documentation & Educational Guides
 
-- [Home Page](https://www.spfinlegal.com/)
-- [About Us & Leadership](https://www.spfinlegal.com/about.html)
-- [Practice Areas & Fee Guidelines](https://www.spfinlegal.com/services.html)
-- [Contact Office & Directions](https://www.spfinlegal.com/contact.html)
-- [Knowledge Hub](https://www.spfinlegal.com/blog/)
-- [Rent Agreement & Pune Police Verification Guide](https://www.spfinlegal.com/blog/rent-agreement-police-verification-pune.html)
-- [Notarized vs Registered Agreements in India](https://www.spfinlegal.com/blog/notarized-vs-registered-agreements-india.html)
-- [Virtual CFO Services for Pune MSMEs](https://www.spfinlegal.com/blog/virtual-cfo-services-msme-pune.html)
-- [GST Registration & Monthly Compliance Checklist](https://www.spfinlegal.com/blog/gst-registration-compliance-checklist.html)
-- [Proprietorship vs LLP vs Pvt Ltd Comparison](https://www.spfinlegal.com/blog/proprietorship-vs-llp-vs-pvt-ltd-india.html)
-- [Advance Tax Due Dates & Penalty Guide](https://www.spfinlegal.com/blog/advance-tax-due-dates-calculation-guide.html)
-- [Income Tax Return (ITR) Filing Guide](https://www.spfinlegal.com/blog/income-tax-return-filing-guide-india.html)
-- [TDS Rates, Due Dates & Returns Guide](https://www.spfinlegal.com/blog/tds-rates-due-dates-returns-guide.html)
-- [GST Late Fees & Interest Rules](https://www.spfinlegal.com/blog/gst-late-fees-interest-return-types-explained.html)
-- [Bookkeeping Basics for Small Businesses](https://www.spfinlegal.com/blog/bookkeeping-basics-for-small-business-india.html)
-- [Udyam MSME Registration Guide](https://www.spfinlegal.com/blog/udyam-registration-msme-benefits-process.html)
-- [Company & LLP Annual MCA Compliance Checklist](https://www.spfinlegal.com/blog/company-llp-annual-compliance-checklist-mca.html)
-- [What to Do When You Receive an Income Tax Notice](https://www.spfinlegal.com/blog/income-tax-notice-what-to-do-guide.html)
-- [Affidavit & Notary Documents in Pune](https://www.spfinlegal.com/blog/affidavit-notary-documents-required-pune.html)
-- [Renewing or Ending a Rent Agreement in Maharashtra](https://www.spfinlegal.com/blog/notice-period-and-end-of-lease-rent-agreement-guide.html)
+- [Home Page](https://spfinlegal.in/)
+- [About Us & Leadership](https://spfinlegal.in/about.html)
+- [Practice Areas & Fee Guidelines](https://spfinlegal.in/services.html)
+- [Contact Office & Directions](https://spfinlegal.in/contact.html)
+- [Knowledge Hub](https://spfinlegal.in/blog/)
+- [Rent Agreement & Pune Police Verification Guide](https://spfinlegal.in/blog/rent-agreement-police-verification-pune.html)
+- [Notarized vs Registered Agreements in India](https://spfinlegal.in/blog/notarized-vs-registered-agreements-india.html)
+- [Virtual CFO Services for Pune MSMEs](https://spfinlegal.in/blog/virtual-cfo-services-msme-pune.html)
+- [GST Registration & Monthly Compliance Checklist](https://spfinlegal.in/blog/gst-registration-compliance-checklist.html)
+- [Proprietorship vs LLP vs Pvt Ltd Comparison](https://spfinlegal.in/blog/proprietorship-vs-llp-vs-pvt-ltd-india.html)
+- [Advance Tax Due Dates & Penalty Guide](https://spfinlegal.in/blog/advance-tax-due-dates-calculation-guide.html)
+- [Income Tax Return (ITR) Filing Guide](https://spfinlegal.in/blog/income-tax-return-filing-guide-india.html)
+- [TDS Rates, Due Dates & Returns Guide](https://spfinlegal.in/blog/tds-rates-due-dates-returns-guide.html)
+- [GST Late Fees & Interest Rules](https://spfinlegal.in/blog/gst-late-fees-interest-return-types-explained.html)
+- [Bookkeeping Basics for Small Businesses](https://spfinlegal.in/blog/bookkeeping-basics-for-small-business-india.html)
+- [Udyam MSME Registration Guide](https://spfinlegal.in/blog/udyam-registration-msme-benefits-process.html)
+- [Company & LLP Annual MCA Compliance Checklist](https://spfinlegal.in/blog/company-llp-annual-compliance-checklist-mca.html)
+- [What to Do When You Receive an Income Tax Notice](https://spfinlegal.in/blog/income-tax-notice-what-to-do-guide.html)
+- [Affidavit & Notary Documents in Pune](https://spfinlegal.in/blog/affidavit-notary-documents-required-pune.html)
+- [Renewing or Ending a Rent Agreement in Maharashtra](https://spfinlegal.in/blog/notice-period-and-end-of-lease-rent-agreement-guide.html)
 
 
 ## High-Intent Local Search Taxonomy & Practice Index
@@ -60,3 +60,10 @@ Core Search Entities & Services Provided:
 8. Business Registration: Private limited company registration Pune, LLP registration, partnership firm registration, sole proprietorship, Udyam / MSME registration, ROC filing.
 9. Legal Advisory & Contracts: Legal documentation Pune, business contract drafting, commercial agreement drafting, MOU drafting, legal notice drafting, property legal advisory.
 10. Virtual CFO: Part-time CFO for MSMEs between 1Cr-50Cr turnover, 13-week rolling cash flow runway forecasting, working capital CMA dockets for bank loans, margin audits.
+
+## Dedicated Service Pages (Pune & PCMC)
+- [Registered Rent Agreement in Pune](https://spfinlegal.in/registered-rent-agreement-pune/): Leave & License drafting, stamp duty, biometric registration, and police verification across Tathawade, Wakad, Hinjawadi IT Park, Punawale, Ravet, and PCMC.
+- [Central Govt. Notary Services in Tathawade](https://spfinlegal.in/notary-services-tathawade-pune/): Sworn affidavits, name change, gap certificates, true copy attestation, and Power of Attorney.
+- [Income Tax (ITR) & GST Consultant in Pune](https://spfinlegal.in/tax-gst-consultant-pune/): Salaried, capital gains & NRI ITR filing, GST registration, GSTR-1/3B/9 returns, TDS, and notice replies.
+- [Virtual CFO & MSME Compliance in Pune](https://spfinlegal.in/virtual-cfo-pune/): Cash flow forecasting, monthly MIS, bank CMA data, bookkeeping, and MCA/ROC compliance.
+- [Editorial Policy & Review Process](https://spfinlegal.in/editorial-policy.html): Verification standards, statutory sources, update cadence, and informational disclaimer.

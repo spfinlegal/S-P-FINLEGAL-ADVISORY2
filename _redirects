@@ -1,0 +1,17 @@
+# 1. Enforce HTTPS and canonical non-www domain (permanent 301 redirects)
+http://spfinlegal.in/* https://spfinlegal.in/:splat 301!
+http://www.spfinlegal.in/* https://spfinlegal.in/:splat 301!
+https://www.spfinlegal.in/* https://spfinlegal.in/:splat 301!
+
+# 2. Block direct access to sensitive files, dotfiles, backups & server code
+/.git/* /404.html 404!
+/.env /404.html 404!
+/.env.* /404.html 404!
+/server.js /404.html 404!
+/package.json /404.html 404!
+/package-lock.json /404.html 404!
+/docker-compose.yml /404.html 404!
+/*.bak /404.html 404!
+/*.old /404.html 404!
+/*.sql /404.html 404!
+/*.log /404.html 404!
